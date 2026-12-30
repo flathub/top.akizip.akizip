@@ -27,8 +27,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/ip7z/7zip.git",
-                    "tag": "26.05",
-                    "commit": "b88c6bc09339de32f7d18bbab900686b244f42ba",
+                    "tag": "26.07",
+                    "commit": "c1cca6e5e2f62b5db537c5ab7c2d918e6718cc9b",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^([\\d.]+)$"
